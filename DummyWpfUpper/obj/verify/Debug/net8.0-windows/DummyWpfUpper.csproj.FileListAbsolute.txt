@@ -1,0 +1,7 @@
+C:\Users\Administrator\Desktop\Badminton\dummy\DummyWpfUpper\obj\verify\Debug\net8.0-windows\DummyWpfUpper.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\Badminton\dummy\DummyWpfUpper\obj\verify\Debug\net8.0-windows\Views\Robot3DWindow.baml
+C:\Users\Administrator\Desktop\Badminton\dummy\DummyWpfUpper\obj\verify\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Administrator\Desktop\Badminton\dummy\DummyWpfUpper\obj\verify\Debug\net8.0-windows\Views\Robot3DWindow.g.cs
+C:\Users\Administrator\Desktop\Badminton\dummy\DummyWpfUpper\obj\verify\Debug\net8.0-windows\App.g.cs
+C:\Users\Administrator\Desktop\Badminton\dummy\DummyWpfUpper\obj\verify\Debug\net8.0-windows\DummyWpfUpper_MarkupCompile.cache
+C:\Users\Administrator\Desktop\Badminton\dummy\DummyWpfUpper\obj\verify\Debug\net8.0-windows\DummyWpfUpper_MarkupCompile.lref

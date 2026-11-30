@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.IO.Ports" Version="8.0.0" />
+    <Compile Include="..\Services\AsciiConnectionType.cs" Link="AsciiConnectionType.cs" />
+    <Compile Include="..\Services\NetworkEndpoint.cs" Link="NetworkEndpoint.cs" />
+    <Compile Include="..\Services\IAsciiTransport.cs" Link="IAsciiTransport.cs" />
+    <Compile Include="..\Services\IAsciiClient.cs" Link="IAsciiClient.cs" />
+    <Compile Include="..\Services\AsciiProtocolClient.cs" Link="AsciiProtocolClient.cs" />
+    <Compile Include="..\Services\SerialAsciiTransport.cs" Link="SerialAsciiTransport.cs" />
+    <Compile Include="..\Services\TcpAsciiTransport.cs" Link="TcpAsciiTransport.cs" />
+    <Compile Include="..\Services\UdpAsciiTransport.cs" Link="UdpAsciiTransport.cs" />
+    <Compile Include="..\Services\TcpServerAsciiTransport.cs" Link="TcpServerAsciiTransport.cs" />
+    <Compile Include="..\Services\UdpServerAsciiTransport.cs" Link="UdpServerAsciiTransport.cs" />
+    <Compile Include="..\Services\SerialAsciiClient.cs" Link="SerialAsciiClient.cs" />
+    <Compile Include="..\Services\Dof6Kinematics.cs" Link="Dof6Kinematics.cs" />
+    <Compile Include="..\Services\TrajectoryPlanner.cs" Link="TrajectoryPlanner.cs" />
+    <Compile Include="..\Services\RrtPlanner.cs" Link="RrtPlanner.cs" />
+    <Compile Include="..\Services\CartesianServo.cs" Link="CartesianServo.cs" />
+  </ItemGroup>
+
+</Project>
