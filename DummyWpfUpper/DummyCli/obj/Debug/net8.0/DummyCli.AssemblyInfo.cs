@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DummyCli")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2cc629fda819030ee5468773cab17ebc77bb12b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0dd8a03244b86478ddb430132c92e919e138534c")]
 [assembly: System.Reflection.AssemblyProductAttribute("DummyCli")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DummyCli")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

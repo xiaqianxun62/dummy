@@ -36,22 +36,27 @@
             </Setter>
         </Style>
     </Window.Resources>
-
+    <!-- 3D 视图 -->
     <Grid Background="{StaticResource ViewportBgBrush}">
+        <!-- 视图页面-->
         <Viewport3D x:Name="Viewport"
                     MouseDown="Viewport_MouseDown"
                     MouseMove="Viewport_MouseMove"
                     MouseUp="Viewport_MouseUp"
                     MouseWheel="Viewport_MouseWheel">
+            <!-- 3D 相机参数 -->
             <Viewport3D.Camera>
+                <!-- 透视相机  Position是相机位置 LookDirection是相机朝向 UpDirection是相机上方向 FieldOfView是相机的视野角度 -->
                 <PerspectiveCamera Position="0.75,-0.75,0.60"
                                    LookDirection="-0.75,0.75,-0.45"
                                    UpDirection="0,0,1"
                                    FieldOfView="45" />
             </Viewport3D.Camera>
-
+            <!-- 3D 环境光 -->
             <ModelVisual3D>
+                <!-- 3D 模型 -->
                 <ModelVisual3D.Content>
+                    <!-- 3D 模型组 ambient light 环境光 directional light 平行光-->
                     <Model3DGroup>
                         <AmbientLight Color="#FF666666" />
                         <DirectionalLight Color="#FFFFFFFF" Direction="-1,-1,-2" />
